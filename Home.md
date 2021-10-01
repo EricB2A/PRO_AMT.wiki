@@ -1,1 +1,4 @@
-Welcome to the PRO_AMT wiki!
+# Bienvenue sur le Wiki AMT_PRO ! 
+
+## Comment contribuer
+- [Présentation du gitflow](Gitflow.md)
