@@ -97,3 +97,45 @@ Ces tags peuvent être ensuite utilisés comme suit:
 </div>     
 <!-- ... -->
 ```
+
+# Passé du contenu depuis les controllers
+Il est possible de passer des objets/variables depuis les controller. Pour cela, il faut utiliser un ModelMap. Ce dernier est un simple mapping clé-valeur.
+
+Exemple:
+`HomeController.java`
+```java
+//... import
+
+@Controller
+public class HomeController {
+
+    @Autowired
+    private CarpetRepository carpetRepository; // repo de nos tapis
+
+    @GetMapping("/accueil")
+    public String index(ModelMap mp) // ModelMap a ajouté pour l'injection de dépendance
+    {
+        // Ajout d'une clé "articles" contenant tous les tapis  
+        mp.addAttribute("articles", carpetRepository.findAll());
+
+        // Affichage de la vue home.jsp
+        return "home";
+    }
+}
+
+```
+
+`home.jsp`
+```xhtml
+               <!--Utilisation de "articles" dans un foreach -->
+               <c:forEach varStatus="idx" items="${articles}" var="article">  
+                      <t:article_thumbnail>
+                            <jsp:attribute name="article_name">${article.name}</jsp:attribute>
+                            <jsp:attribute name="article_price">${article.price}</jsp:attribute>
+                            <jsp:attribute name="article_img_path">${article.imagePath}</jsp:attribute>
+                            <jsp:attribute name="article_nb_stars">${idx.index}</jsp:attribute>
+                        </t:article_thumbnail>
+
+                </c:forEach>
+
+```
