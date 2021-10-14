@@ -1,6 +1,6 @@
 # Collaboration
 ## Pratiques collaboratives
-Nous utilisons la méthodologie AGILE et plus particulièrement le framework SCRUM, que nous pouvons décrire en quelques points : 
+Nous utilisons la méthodologie AGILE et plus particulièrement le framework `Scrum`, que nous pouvons décrire en quelques points : 
 - Le `Scrum master` est l'enseignant, Monsieur Glassey
 - La durée `Sprints` est définie par le `Scrum master`, et peuvent durer plusieurs semaines
 - Le `Sprint backlog` est également donné par le `Scrum master`
