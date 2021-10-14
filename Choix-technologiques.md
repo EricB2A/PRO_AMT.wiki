@@ -9,6 +9,13 @@ Tomcat Embedded
 ## Inconvénients
 - 
 
+## Autres possibilités
+- Tomcat
+- Jetty
+- WebSphere
+- WebLogic
+- JBoss
+
 # Framework
 ## Choix
 
