@@ -1,4 +1,4 @@
-# Vision du produit
+# Vision du produit
 ## Introduction
 Silky Road ou la route de la soie en français est un réseau ancien de routes commerciales entre l'Asie et l'Europe, par lesquelles transitaient de nombreuses marchandises, ainsi que des techniques, des idées, des religions. 
 
