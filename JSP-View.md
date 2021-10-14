@@ -1,9 +1,10 @@
-# Structure des dossiers
+# Vues JSP
+## Structure des dossiers
 - `main/resources/static` contient les resources des vues: images/css/js
 - `webapp/WEB-INF/jsp` contient les fichiers JSP/vues/composants graphiques
 - `webapp/WEB-INF/tags` contient les tags personnalisés. Eg: `<Article></Article>` qui afficherait un article
 
-# Créer une view
+## Créer une view
 
 Créer un fichier dans le dossier `jsp`. La view peut ensuite être appelée depuis un controller/servlet en
 retournant simplement le nom du fichier( string ). 
@@ -43,7 +44,7 @@ public class HomeController {
     }
 }
 ```
-## Tags/balises personnalisés
+### Tags/balises personnalisés
 Il est possible de créer des tags personnalisés (`.tag`), par exemple, pour une vignette affichant un article. Ceux-ci
 pourront être utiliser pour créer des composants réutilisables et pour alléger le contenu des pages.
 

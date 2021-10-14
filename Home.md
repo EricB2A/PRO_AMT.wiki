@@ -1,4 +1,7 @@
-# Bienvenue sur le Wiki AMT_PRO ! 
-
-- [Gitflow](Gitflow)
-- [JSP View](https://github.com/EricB2A/PRO_AMT/wiki/JSP-View)
+# Bienvenue sur le Wiki Silky Road (cours AMT) ! 
+- [Notre vision de the Silky Road](Vision-du-produit)
+- [Comment nous utilisons git (Gitflow)](Gitflow)
+- [Collaboration](Collaboration)
+- [Présentation de la stack technologique](Choix-technologiques)
+- [Nos conventions de nommage](Convention-de-nommage)
+- [Utilisation des vues JSP](JSP-view)

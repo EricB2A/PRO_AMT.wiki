@@ -1,45 +1,47 @@
-# Serveur applicatif
-## Choix
-Tomcat Embedded
+# Choix technologiques
+Nous résumons ici rapidement la stack technologique utilisé. 
 
-## Avantages
+## Serveur applicatif
+**Tomcat Embedded**
+
+Avantages : 
 - Serveur de base livré avec Spring Boot
 - Inclus dans l'artéfact, le serveur est lancé en même temps que l'application
 
-## Inconvénients
-- 
-
-## Autres possibilités
+Alternatives : 
 - Tomcat
 - Jetty
 - WebSphere
 - WebLogic
 - JBoss
 
-# Framework
-## Choix
+## Framework back-end
+**Spring Boot**
 
-Spring Boot
+Avantages :
+- Accès facile à de la documentation
+- Vagues connaissances initiales 
+- Java
 
-## Avantages
-- Beaucoup de documentation / tutoriels 
-- Connaissances initiales 
-- 1
+Inconvénients :
+- Beaucoup de code "magique"
+- Java
 
-## Inconvénients
-- 1
-- 1
-- 1
+## SGBD
+**MySQL**
 
-# Database
-
-## Choix
-MySQL
-
-## Avantages
-- Vu en cours
+Avantages
 - Largement supporté (connector disponible sur Maven)
+- Connu 
+- Documentation existante
 
-## Inconvénients
-- ?
-- ?
+Inconvéniens : 
+- Scalabilité difficile
+- Transactions pas toujours efficace
+
+
+Alternatives : 
+- PostgreSQL
+- SQLite
+- MariaDB 
+- CouchBase (non-relationnel)
