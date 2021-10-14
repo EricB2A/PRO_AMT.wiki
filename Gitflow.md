@@ -36,7 +36,7 @@ Nous utilisons les `tags` pour nommer les release et nous y retrouver plus facil
 - `git tag` : liste les tags
 - `git tag v1.4-lw` : créé un tag simple
 - `git tag -a v1.4 -m "my version 1.4"` : créé un tag annoté
-- `git push origin v1.` : push le tag. ne se fait pas automatiquement quand on push un commit (🖕)
+- `git push origin v1.` : push le tag. ne se fait pas automatiquement quand on push un commit
 
 ## Références
 - [Atlassian](https://www.atlassian.com/continuous-delivery/continuous-integration/trunk-based-development)
