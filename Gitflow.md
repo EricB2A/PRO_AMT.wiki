@@ -20,11 +20,12 @@ Faiblesses :
 
 ## Exemple de contribution 
 Voici un exemple factice de Stéfan, développeur souhaitant contribuer au git : 
-- Stéfan veut coder une fonctionnalité de la story n°7. Il créé donc l'issue détaillant le travail à effectuer.
+- Stéfan veut coder une fonctionnalité de la story n°7. Il créé donc l'issue détaillant le travail à effectuer. Le format de titre de l'issue est le suivant : "Story 00X : Descriptif de l'issue"
 - Stéfan créé une branche temporaire à partir de main.
 - Stéfan code la story n°7, qu'il commit sur sa branche nouvellement créée.
 - Stéfan ajoute les tests nécessaire à l'intégration continue de son code.
 - Une fois terminé, Stéfan merge sur main sa branche, en faisant attention à ce que cette dernière passe les tests.
+    - Dans le message du merge il référence l'issue en question
 - Stéfan ferme l'issue et supprime sa branche temporaire.
 - S'il s'agit d'une relase, Stéfan ajoute un `tag` release.
 
