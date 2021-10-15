@@ -7,12 +7,8 @@ De manière générale, nous utiliserons le camelCase pour nommer nos classes/in
 * Méthodes: commence par une minuscule
 * Variables: règle identique aux méthodes
 * Constantes: les constantes devront être écrites en mascule et snake_case. 
-
-## HTML/CSS/JS
-### HTML & CSS
-
-
-### JS
+## Javascript
+Le Javascript applique également camelCase comme convention de nommage comme celles définies pour Java. Nous utilisons la notation "class" pour la définition des classes Javascript. Bien évidement, la convention s'applique uniquement pour le nommage des classes, méthodes, fonctions et des variables.
 
 
 
