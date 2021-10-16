@@ -128,15 +128,14 @@ public class HomeController {
 
 `home.jsp`
 ```xhtml
-               <!--Utilisation de "articles" dans un foreach -->
-               <c:forEach varStatus="idx" items="${articles}" var="article">  
-                      <t:article_thumbnail>
-                            <jsp:attribute name="article_name">${article.name}</jsp:attribute>
-                            <jsp:attribute name="article_price">${article.price}</jsp:attribute>
-                            <jsp:attribute name="article_img_path">${article.imagePath}</jsp:attribute>
-                            <jsp:attribute name="article_nb_stars">${idx.index}</jsp:attribute>
-                        </t:article_thumbnail>
-
-                </c:forEach>
+ <!--Utilisation de "articles" dans un foreach -->
+ <c:forEach varStatus="idx" items="${articles}" var="article">  
+         <t:article_thumbnail>
+                   <jsp:attribute name="article_name">${article.name}</jsp:attribute>
+                   <jsp:attribute name="article_price">${article.price}</jsp:attribute>
+                   <jsp:attribute name="article_img_path">${article.imagePath}</jsp:attribute>
+                   <jsp:attribute name="article_nb_stars">${idx.index}</jsp:attribute>
+          </t:article_thumbnail>
+</c:forEach>
 
 ```
