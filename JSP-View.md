@@ -9,7 +9,7 @@
 Créer un fichier dans le dossier `jsp`. La view peut ensuite être appelée depuis un controller/servlet en
 retournant simplement le nom du fichier( string ). 
 
-Pour éviter de recréer l'apparence du site à chaque page un site est disponbile et peut être utiliser de la manière suivante:
+Pour éviter de recréer l'apparence du site à chaque page, un template du site est disponbile et peut être utiliser de la manière suivante:
 
 ```xhtml
 
