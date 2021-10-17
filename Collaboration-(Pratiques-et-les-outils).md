@@ -4,7 +4,7 @@ Nous utilisons la méthodologie AGILE et plus particulièrement le framework `Sc
 - Le `Scrum master` est l'enseignant, Monsieur Glassey
 - La durée `Sprints` est définie par le `Scrum master`, et peuvent durer plusieurs semaines
 - Le `Sprint backlog` est également donné par le `Scrum master`
-- Les développeurs effectuent régulièrement des `Stand-up meetings`, en utilisant les moyens de collaboration mentionnés ci-dessous
+- Les développeurs effectuent des `Stand-up meetings` au minimum une fois par semaine, en utilisant les moyens de collaboration mentionnés ci-dessous
 - À la fin de chaque Sprint, le `Scrum master`effectue une `Review` de ce qui a été fourni et peut faire une `Retrospective` sur le fonctionnement de l'équipe
 
 Les `Stories` sont introduites par le `Scrum master` via l'outil [Ice scrum](https://cloud.icescrum.com/p/AMTSILKYRO). Les développeurs complètent au moyen de la `Task board` les tâches accomplies, liant chaque tâche à une `Story`. 
