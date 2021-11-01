@@ -9,6 +9,8 @@ Nous utilisons la méthodologie AGILE et plus particulièrement le framework `Sc
 
 Les `Stories` sont introduites par le `Scrum master` via l'outil [Ice scrum](https://cloud.icescrum.com/p/AMTSILKYRO). Les développeurs complètent au moyen de la `Task board` les tâches accomplies, liant chaque tâche à une `Story`. 
 
+Une Story peut être résolu au moyens de plusieurs Tasks, chaque task crée doit contenir dans le descriptif la liste des Tests, nr.) description, au quels elle corresponds. La personne résponsable de la tache doit la prendre "Take".
+
 Le développeur peut lier une `Story` à une [Issue Github](https://github.com/EricB2A/PRO_AMT/issues).
 
 ## Outil de collaboration
