@@ -1,6 +1,6 @@
 # Authentification
 Afin de profiter d'une base solide pour notre application, nous avons décider d'intégrer le service d'authentification fourni avec Spring Security.
-![UML login](https://github.com/EricB2A/PRO_AMT/blob/dce974318354bb2b5a95f54f48f3e04d6573c95d/docs/uml/model_images/model.png)
+![UML login](https://github.com/EricB2A/PRO_AMT/blob/d2d98cb79094e5b049cb52143d4af0fe67d8c71c/docs/uml/model_images/login.png)
 
 ## Login / connexion
 Spring Security laisse la possiblité de déléguer l'authentification à un `AuthentificationProvider` qui se chargera d'authentifier l'utilisateur selon nos besoins. 
@@ -24,6 +24,6 @@ Spring Security permet de configurer les droits des routes. Les règles sont dé
 - Les routes matchant ``
 - Les routes `/login` & `/signup` sont accessibles lorsqu'on n'est pas loggué
 - Les routes matchant `/`, `/carpets`, `/accueil`, `/images/**`, `/css/**`, `/js/**`, `/catalog/**`, `/cart/**`,`/carpet-photos/**` sont accessibles par tout le monde.
-
+- Toutes les autres requêtes sont refusées sans autres conditions
 
 
