@@ -1,7 +1,7 @@
 # Authentification
 Afin de profiter d'une base solide pour notre application, nous avons décider d'intégrer le service d'authentification fourni avec Spring Security.
 
-![uml authentification](./resources/login.png)
+![uml authentification](![model](docs/uml/model_images/login.png))
 ## Login / connexion
 Spring Security laisse la possiblité de déléguer l'authentification à un `AuthentificationProvider` qui se chargera d'authentifier l'utilisateur selon nos besoins. 
 
