@@ -5,3 +5,4 @@
 - [Présentation de la stack technologique](Choix-technologiques)
 - [Nos conventions de nommage](Convention-de-nommage-pour-la-couche-métier)
 - [Utilisation des vues JSP](JSP-view)
+- [Authentification](Authentification)
